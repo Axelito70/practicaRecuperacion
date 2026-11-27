@@ -498,17 +498,15 @@ Es la interfaz utilizada para ejecutar comandos de Linux y MariaDB sin utilizar 
 
 [Importar la base de datos](capturas/img9.png)
 
-[Comparar la cantidad de registros](capturas/img10.1.png)
+[Comparar la cantidad de registros](capturas/10.1.png)
 
 [Verificar la vista](capturas/img10.2.png)
 
 [Verificar la integridad referencial](capturas/img10.3.png)
 
-[Verificar la estructura de la tabla](capturas/img10.4.png)
+[Verificar la estructura de la tabla](capturas/10.4.png)
 
-[Importar la base de datos](capturas/img9.png)
 
-[Importar la base de datos](capturas/img9.png)
 
 
 
