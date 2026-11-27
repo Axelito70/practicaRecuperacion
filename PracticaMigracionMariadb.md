@@ -478,11 +478,7 @@ Es la interfaz utilizada para ejecutar comandos de Linux y MariaDB sin utilizar 
 
 # Evidencias
 
-En esta seccion se deben colocar las capturas de pantalla obtenidas durante la practica.
 
-Ejemplo:
-
-```text
 
 ![Creacion de la carpeta utilizada](capturas/img1.png)
 
@@ -515,8 +511,5 @@ Ejemplo:
 ![Importar la base de datos](capturas/img9.png)
 
 
-
-
-```
 
 
