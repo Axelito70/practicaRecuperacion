@@ -480,35 +480,35 @@ Es la interfaz utilizada para ejecutar comandos de Linux y MariaDB sin utilizar 
 
 
 
-![Creacion de la carpeta utilizada](capturas/img1.png)
+[Creacion de la carpeta utilizada](capturas/img1.png)
 
-![Creacion de la base de datos](capturas/img2.png)
+[Creacion de la base de datos](capturas/img2.png)
 
-![Insertar los datos](capturas/img3.png)
+[Insertar los datos](capturas/img3.png)
 
-![Crear una vista](capturas/img4.png)
+[Crear una vista](capturas/img4.png)
 
-![Registrar los datos del origen](capturas/img5.png)
+[Registrar los datos del origen](capturas/img5.png)
 
-![Crear un respaldo antes de migrar](capturas/img6.png)
+[Crear un respaldo antes de migrar](capturas/img6.png)
 
-![Exportar la base de datos](capturas/img7.png)
+[Exportar la base de datos](capturas/img7.png)
 
-![Crear una nueva base de datos](capturas/img8.png)
+[Crear una nueva base de datos](capturas/img8.png)
 
-![Importar la base de datos](capturas/img9.png)
+[Importar la base de datos](capturas/img9.png)
 
-![Comparar la cantidad de registros](capturas/img10.1.png)
+[Comparar la cantidad de registros](capturas/img10.1.png)
 
-![Verificar la vista](capturas/img10.2.png)
+[Verificar la vista](capturas/img10.2.png)
 
-![Verificar la integridad referencial](capturas/img10.3.png)
+[Verificar la integridad referencial](capturas/img10.3.png)
 
-![Verificar la estructura de la tabla](capturas/img10.4.png)
+[Verificar la estructura de la tabla](capturas/img10.4.png)
 
-![Importar la base de datos](capturas/img9.png)
+[Importar la base de datos](capturas/img9.png)
 
-![Importar la base de datos](capturas/img9.png)
+[Importar la base de datos](capturas/img9.png)
 
 
 
